@@ -277,7 +277,7 @@
 <div class="top-bar">
     <h1>⚽ HKJC <span>角球多維度分析</span> Dashboard</h1>
     <div class="meta">
-        生成時間：2026-12-23 17:30:24<br>
+        生成時間：2026-12-24 08:00:18<br>
         全量分析 · 純客觀數學模型 × 深度戰術風格 | HKJC + SofaScore
         <button id="themeToggle" class="theme-btn" onclick="cycleTheme()" title="跟系統時間自動轉色，撳一下可手動切換">🌗 自動（跟時間）</button>
     </div>
@@ -295,7 +295,7 @@
 <div class="stats-grid">
     <div class="stat-box">
         <div class="label">分析賽事總數</div>
-        <div class="value blue">37</div>
+        <div class="value blue">23</div>
     </div>
     <div class="stat-box">
         <div class="label">走地中</div>
@@ -304,25 +304,25 @@
     </div>
     <div class="stat-box">
         <div class="label">未開賽</div>
-        <div class="value blue">37</div>
+        <div class="value blue">23</div>
         <div class="sub">初盤分析</div>
     </div>
     <div class="stat-box clickable" onclick="jumpToFilter('positive')" title="撳一下：跳落去下面表格並篩選出 +EV 場次">
         <div class="label">+EV 賽事</div>
-        <div class="value green">20</div>
+        <div class="value green">15</div>
         <div class="sub">模型機率 > 市場隱含 · 撳我跳轉睇</div>
     </div>
     <div class="stat-box clickable" onclick="jumpToFilter('strong')" title="撳一下：跳落去下面表格並篩選出強推薦場次">
         <div class="label">強推薦 (+EV>5%)</div>
-        <div class="value green">12</div>
+        <div class="value green">9</div>
         <div class="sub">值得重點關注 · 撳我跳轉睇</div>
     </div>
     <div class="stat-box">
         <div class="label">風險分佈</div>
         <div class="value" style="font-size:16px;">
             <span style="color:#ff6b6b;">高0</span> /
-            <span style="color:#ffa502;">中14</span> /
-            <span style="color:#6bffa8;">低23</span>
+            <span style="color:#ffa502;">中6</span> /
+            <span style="color:#6bffa8;">低17</span>
         </div>
     </div>
 </div>
@@ -1126,31 +1126,6 @@
                 
                 <tr class="top-rec">
                     <td>2</td>
-                    <td style="max-width:120px;overflow:hidden;text-overflow:ellipsis;">日本天皇盃</td>
-                    <td><strong>廣島三箭</strong></td>
-                    <td><strong>大阪飛腳</strong></td>
-                    <td>
-                        
-                        <span class="tag">17:30</span>
-                        
-                    </td>
-                    <td>
-                        -
-                    </td>
-                    <td>9.5</td>
-                    <td>
-                        <strong>細</strong>
-                    </td>
-                    <td class="ev-pos" title="期望回報：每投注 $100 的長期預期盈虧">
-                        +24.3%
-                    </td>
-                    <td>
-                        <span class="tag tag-risk-low">低</span>
-                    </td>
-                </tr>
-                
-                <tr class="top-rec">
-                    <td>3</td>
                     <td style="max-width:120px;overflow:hidden;text-overflow:ellipsis;">英格蘭超級聯賽</td>
                     <td><strong>熱刺</strong></td>
                     <td><strong>般尼茅夫</strong></td>
@@ -1175,7 +1150,7 @@
                 </tr>
                 
                 <tr class="top-rec">
-                    <td>4</td>
+                    <td>3</td>
                     <td style="max-width:120px;overflow:hidden;text-overflow:ellipsis;">英格蘭超級聯賽</td>
                     <td><strong>阿士東維拉</strong></td>
                     <td><strong>列斯聯</strong></td>
@@ -1200,7 +1175,7 @@
                 </tr>
                 
                 <tr class="top-rec">
-                    <td>5</td>
+                    <td>4</td>
                     <td style="max-width:120px;overflow:hidden;text-overflow:ellipsis;">英格蘭超級聯賽</td>
                     <td><strong>水晶宮</strong></td>
                     <td><strong>阿仙奴</strong></td>
@@ -1224,6 +1199,31 @@
                     </td>
                 </tr>
                 
+                <tr class="top-rec">
+                    <td>5</td>
+                    <td style="max-width:120px;overflow:hidden;text-overflow:ellipsis;">英格蘭超級聯賽</td>
+                    <td><strong>紐卡素</strong></td>
+                    <td><strong>曼城</strong></td>
+                    <td>
+                        
+                        <span class="tag">04:00</span>
+                        
+                    </td>
+                    <td>
+                        -
+                    </td>
+                    <td>10.5</td>
+                    <td>
+                        <strong>大</strong>
+                    </td>
+                    <td class="ev-pos" title="期望回報：每投注 $100 的長期預期盈虧">
+                        +9.5%
+                    </td>
+                    <td>
+                        <span class="tag tag-risk-low">低</span>
+                    </td>
+                </tr>
+                
             </tbody>
         </table>
         <div class="note" style="padding:12px 24px;">
@@ -1237,16 +1237,16 @@
 <!-- ===== 全部賽事總覽表 ===== -->
 <div class="section-title">
     全部賽事分析總覽
-    <span class="badge">共 37 場</span>
+    <span class="badge">共 23 場</span>
     <span class="badge badge-live">0 場走地</span>
 </div>
 
 <div class="filter-bar">
-    <button class="filter-btn active" data-filter="all" onclick="filterMatches('all', this)">全部 (37)</button>
+    <button class="filter-btn active" data-filter="all" onclick="filterMatches('all', this)">全部 (23)</button>
     <button class="filter-btn" data-filter="live" onclick="filterMatches('live', this)">走地中 (0)</button>
-    <button class="filter-btn" data-filter="pre" onclick="filterMatches('pre', this)">未開賽 (37)</button>
-    <button class="filter-btn" data-filter="positive" onclick="filterMatches('positive', this)">+EV (20)</button>
-    <button class="filter-btn" data-filter="strong" onclick="filterMatches('strong', this)">強推薦 (12)</button>
+    <button class="filter-btn" data-filter="pre" onclick="filterMatches('pre', this)">未開賽 (23)</button>
+    <button class="filter-btn" data-filter="positive" onclick="filterMatches('positive', this)">+EV (15)</button>
+    <button class="filter-btn" data-filter="strong" onclick="filterMatches('strong', this)">強推薦 (9)</button>
 </div>
 
 <div class="legend-bar">
@@ -1278,1344 +1278,6 @@
                 </tr>
             </thead>
             <tbody>
-                
-                <tr class="click-row" data-status="pre" data-ev="neg" data-strong="no" onclick="toggleDetail('detail-FB0881', this)">
-                    <td>FB0881</td>
-                    <td style="max-width:130px;overflow:hidden;text-overflow:ellipsis;" title="日本天皇盃">日本天皇盃</td>
-                    <td><strong>町田澤維亞</strong></td>
-                    <td><strong>柏雷素爾</strong></td>
-                    <td>17:30</td>
-                    <td>
-                        <span class="tag">未開賽</span>
-                    </td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td><strong>9.5</strong></td>
-                    <td>1.97</td>
-                    <td>1.74</td>
-                    <td>9.51</td>
-                    <td>
-                        <strong>大</strong>
-                    </td>
-                    <td class="ev-neg" title="期望回報：每投注 $100 的長期預期盈虧">
-                        -5.5%
-                    </td>
-                    <td>
-                        <span class="tag tag-risk-low">低</span>
-                    </td>
-                    <td>51.7</td>
-                    <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#9ab0c6;" title="兩隊都唔算極端，邊路中路輪住攻，角球產出睇當日心情。 兩隊半斤八両，呢場好大機會係拉鋸戰。 盃賽一場過，緊張程度自動加乘，角球隨時多幾粒。 模型 9.51 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。">💬 兩隊都唔算極端，邊路中路輪住攻，角球產出睇當日心情。 兩隊半斤八両，呢場好大機會係拉鋸戰。 盃賽一場過，緊張程度自動加乘，角球隨時多幾粒。 模型 9.51 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。</td>
-                </tr>
-                <!-- 展開詳情行 -->
-                <tr class="match-detail" id="detail-FB0881">
-                    <td colspan="17">
-                        <div class="detail-inner">
-                            <div style="background:rgba(255,196,0,0.07);border-left:4px solid #ffc400;padding:10px 14px;border-radius:6px;margin-bottom:14px;font-size:13px;line-height:1.8;color:#d8c89a;">
-                                💬 <strong>評語：</strong>兩隊都唔算極端，邊路中路輪住攻，角球產出睇當日心情。 兩隊半斤八両，呢場好大機會係拉鋸戰。 盃賽一場過，緊張程度自動加乘，角球隨時多幾粒。 模型 9.51 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。
-                            </div>
-                            <div class="detail-grid">
-                                <!-- 左欄：初盤/走地 EV 分析 -->
-                                <div class="detail-section">
-                                    <h4>
-                                        初盤 EV 分析
-                                    </h4>
-                                    <table>
-                                        <tr>
-                                            <td style="color:#7a8a9a;">盤口</td>
-                                            <td style="color:#7a8a9a;">賠率</td>
-                                            <td style="color:#7a8a9a;">客觀機率</td>
-                                            <td style="color:#7a8a9a;">EV</td>
-                                            <td style="color:#7a8a9a;">建議</td>
-                                        </tr>
-                                        
-                                        <tr>
-                                            <td>大 9.5</td>
-                                            <td>1.97</td>
-                                            <td>47.95%</td>
-                                            <td class="ev-neg">-5.5%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        <tr>
-                                            <td>細 9.5</td>
-                                            <td>1.74</td>
-                                            <td>52.05%</td>
-                                            <td class="ev-neg">-9.4%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        
-                                    </table>
-
-                                    <h4 style="margin-top:16px;">戰術風格</h4>
-                                    <p style="font-size:12px;line-height:1.8;color:#a0b0c0;">雙方戰術風格接近，邊路與中路攻防交替，角球產出取決於開局後的戰術調整與比賽狀態。</p>
-                                    <div style="margin-top:8px;">
-                                        <span class="tag">主隊: 中路控球型</span>
-                                        <span class="tag">客隊: 中路控球型</span>
-                                        <span class="tag">戰術倍率: 1.0934</span>
-                                        <span class="tag tag-hot">盃賽 ×0.97</span>
-                                    </div>
-                                </div>
-
-                                <!-- 右欄：即時戰術數據 -->
-                                <div class="detail-section">
-                                    
-
-                                    <h4 style="margin-top:16px;">模型參數</h4>
-                                    <table>
-                                        <tr><td style="color:#7a8a9a;">基礎 xC（主+客）</td><td>5.0 + 4.0</td></tr>
-                                        <tr><td style="color:#7a8a9a;">初始 xC</td><td>9.51</td></tr>
-                                        
-                                        <tr><td style="color:#7a8a9a;">近況數據</td>
-                                            <td>主 1 場 (均5.0) / 客 1 場 (均5.0)</td>
-                                        </tr>
-                                    </table>
-                                </div>
-                            </div>
-                        </div>
-                    </td>
-                </tr>
-                
-                <tr class="click-row" data-status="pre" data-ev="pos" data-strong="yes" onclick="toggleDetail('detail-FB0880', this)">
-                    <td>FB0880</td>
-                    <td style="max-width:130px;overflow:hidden;text-overflow:ellipsis;" title="日本天皇盃">日本天皇盃</td>
-                    <td><strong>廣島三箭</strong></td>
-                    <td><strong>大阪飛腳</strong></td>
-                    <td>17:30</td>
-                    <td>
-                        <span class="tag">未開賽</span>
-                    </td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td><strong>9.5</strong></td>
-                    <td>1.74</td>
-                    <td>1.97</td>
-                    <td>8.67</td>
-                    <td>
-                        <strong>細</strong>
-                    </td>
-                    <td class="ev-pos" title="期望回報：每投注 $100 的長期預期盈虧">
-                        +24.3%
-                    </td>
-                    <td>
-                        <span class="tag tag-risk-low">低</span>
-                    </td>
-                    <td>57.0</td>
-                    <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#9ab0c6;" title="兩隊都唔算極端，邊路中路輪住攻，角球產出睇當日心情。 睇近期產出，廣島三箭 明顯撳住 大阪飛腳 嚟打，除非戰局有變，否則圍攻場面唔少。 盃賽一場過，緊張程度自動加乘，角球隨時多幾粒。 模型只數到 8.67 粒，馬會仲開 9.5 線，細波先係真愛。">💬 兩隊都唔算極端，邊路中路輪住攻，角球產出睇當日心情。 睇近期產出，廣島三箭 明顯撳住 大阪飛腳 嚟打，除非戰局有變，否則圍攻場面唔少。 盃賽一場過，緊張程度自動加乘，角球隨時多幾粒。 模型只數到 8.67 粒，馬會仲開 9.5 線，細波先係真愛。</td>
-                </tr>
-                <!-- 展開詳情行 -->
-                <tr class="match-detail" id="detail-FB0880">
-                    <td colspan="17">
-                        <div class="detail-inner">
-                            <div style="background:rgba(255,196,0,0.07);border-left:4px solid #ffc400;padding:10px 14px;border-radius:6px;margin-bottom:14px;font-size:13px;line-height:1.8;color:#d8c89a;">
-                                💬 <strong>評語：</strong>兩隊都唔算極端，邊路中路輪住攻，角球產出睇當日心情。 睇近期產出，廣島三箭 明顯撳住 大阪飛腳 嚟打，除非戰局有變，否則圍攻場面唔少。 盃賽一場過，緊張程度自動加乘，角球隨時多幾粒。 模型只數到 8.67 粒，馬會仲開 9.5 線，細波先係真愛。
-                            </div>
-                            <div class="detail-grid">
-                                <!-- 左欄：初盤/走地 EV 分析 -->
-                                <div class="detail-section">
-                                    <h4>
-                                        初盤 EV 分析
-                                    </h4>
-                                    <table>
-                                        <tr>
-                                            <td style="color:#7a8a9a;">盤口</td>
-                                            <td style="color:#7a8a9a;">賠率</td>
-                                            <td style="color:#7a8a9a;">客觀機率</td>
-                                            <td style="color:#7a8a9a;">EV</td>
-                                            <td style="color:#7a8a9a;">建議</td>
-                                        </tr>
-                                        
-                                        <tr>
-                                            <td>大 9.5</td>
-                                            <td>1.74</td>
-                                            <td>36.92%</td>
-                                            <td class="ev-neg">-35.8%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        <tr>
-                                            <td>細 9.5</td>
-                                            <td>1.97</td>
-                                            <td>63.08%</td>
-                                            <td class="ev-pos">+24.3%</td>
-                                            <td><span class="tag tag-hot">+EV</span></td>
-                                        </tr>
-                                        
-                                    </table>
-
-                                    <h4 style="margin-top:16px;">戰術風格</h4>
-                                    <p style="font-size:12px;line-height:1.8;color:#a0b0c0;">雙方戰術風格接近，邊路與中路攻防交替，角球產出取決於開局後的戰術調整與比賽狀態。</p>
-                                    <div style="margin-top:8px;">
-                                        <span class="tag">主隊: 中路控球型</span>
-                                        <span class="tag">客隊: 中路控球型</span>
-                                        <span class="tag">戰術倍率: 1.1097</span>
-                                        <span class="tag tag-hot">盃賽 ×0.97</span>
-                                    </div>
-                                </div>
-
-                                <!-- 右欄：即時戰術數據 -->
-                                <div class="detail-section">
-                                    
-
-                                    <h4 style="margin-top:16px;">模型參數</h4>
-                                    <table>
-                                        <tr><td style="color:#7a8a9a;">基礎 xC（主+客）</td><td>3.6 + 2.4</td></tr>
-                                        <tr><td style="color:#7a8a9a;">初始 xC</td><td>8.67</td></tr>
-                                        
-                                        <tr><td style="color:#7a8a9a;">近況數據</td>
-                                            <td>主 2 場 (均6.0) / 客 1 場 (均6.0)</td>
-                                        </tr>
-                                    </table>
-                                </div>
-                            </div>
-                        </div>
-                    </td>
-                </tr>
-                
-                <tr class="click-row" data-status="pre" data-ev="pos" data-strong="yes" onclick="toggleDetail('detail-FB0893', this)">
-                    <td>FB0893</td>
-                    <td style="max-width:130px;overflow:hidden;text-overflow:ellipsis;" title="日本天皇盃">日本天皇盃</td>
-                    <td><strong>鹿島鹿角</strong></td>
-                    <td><strong>清水心跳</strong></td>
-                    <td>18:00</td>
-                    <td>
-                        <span class="tag">未開賽</span>
-                    </td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td><strong>9.5</strong></td>
-                    <td>1.86</td>
-                    <td>1.84</td>
-                    <td>9.08</td>
-                    <td>
-                        <strong>細</strong>
-                    </td>
-                    <td class="ev-pos" title="期望回報：每投注 $100 的長期預期盈虧">
-                        +6.1%
-                    </td>
-                    <td>
-                        <span class="tag tag-risk-low">低</span>
-                    </td>
-                    <td>57.0</td>
-                    <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#9ab0c6;" title="兩隊都唔算極端，邊路中路輪住攻，角球產出睇當日心情。 睇近期產出，鹿島鹿角 明顯撳住 清水心跳 嚟打，除非戰局有變，否則圍攻場面唔少。 盃賽一場過，緊張程度自動加乘，角球隨時多幾粒。 模型 9.08 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。">💬 兩隊都唔算極端，邊路中路輪住攻，角球產出睇當日心情。 睇近期產出，鹿島鹿角 明顯撳住 清水心跳 嚟打，除非戰局有變，否則圍攻場面唔少。 盃賽一場過，緊張程度自動加乘，角球隨時多幾粒。 模型 9.08 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。</td>
-                </tr>
-                <!-- 展開詳情行 -->
-                <tr class="match-detail" id="detail-FB0893">
-                    <td colspan="17">
-                        <div class="detail-inner">
-                            <div style="background:rgba(255,196,0,0.07);border-left:4px solid #ffc400;padding:10px 14px;border-radius:6px;margin-bottom:14px;font-size:13px;line-height:1.8;color:#d8c89a;">
-                                💬 <strong>評語：</strong>兩隊都唔算極端，邊路中路輪住攻，角球產出睇當日心情。 睇近期產出，鹿島鹿角 明顯撳住 清水心跳 嚟打，除非戰局有變，否則圍攻場面唔少。 盃賽一場過，緊張程度自動加乘，角球隨時多幾粒。 模型 9.08 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。
-                            </div>
-                            <div class="detail-grid">
-                                <!-- 左欄：初盤/走地 EV 分析 -->
-                                <div class="detail-section">
-                                    <h4>
-                                        初盤 EV 分析
-                                    </h4>
-                                    <table>
-                                        <tr>
-                                            <td style="color:#7a8a9a;">盤口</td>
-                                            <td style="color:#7a8a9a;">賠率</td>
-                                            <td style="color:#7a8a9a;">客觀機率</td>
-                                            <td style="color:#7a8a9a;">EV</td>
-                                            <td style="color:#7a8a9a;">建議</td>
-                                        </tr>
-                                        
-                                        <tr>
-                                            <td>大 9.5</td>
-                                            <td>1.86</td>
-                                            <td>42.31%</td>
-                                            <td class="ev-neg">-21.3%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        <tr>
-                                            <td>細 9.5</td>
-                                            <td>1.84</td>
-                                            <td>57.69%</td>
-                                            <td class="ev-pos">+6.1%</td>
-                                            <td><span class="tag tag-hot">+EV</span></td>
-                                        </tr>
-                                        
-                                    </table>
-
-                                    <h4 style="margin-top:16px;">戰術風格</h4>
-                                    <p style="font-size:12px;line-height:1.8;color:#a0b0c0;">雙方戰術風格接近，邊路與中路攻防交替，角球產出取決於開局後的戰術調整與比賽狀態。</p>
-                                    <div style="margin-top:8px;">
-                                        <span class="tag">主隊: 中路控球型</span>
-                                        <span class="tag">客隊: 中路控球型</span>
-                                        <span class="tag">戰術倍率: 1.0852</span>
-                                        <span class="tag tag-hot">盃賽 ×0.97</span>
-                                    </div>
-                                </div>
-
-                                <!-- 右欄：即時戰術數據 -->
-                                <div class="detail-section">
-                                    
-
-                                    <h4 style="margin-top:16px;">模型參數</h4>
-                                    <table>
-                                        <tr><td style="color:#7a8a9a;">基礎 xC（主+客）</td><td>5.85 + 2.0</td></tr>
-                                        <tr><td style="color:#7a8a9a;">初始 xC</td><td>9.08</td></tr>
-                                        
-                                        <tr><td style="color:#7a8a9a;">近況數據</td>
-                                            <td>主 2 場 (均4.5) / 客 2 場 (均3.0)</td>
-                                        </tr>
-                                    </table>
-                                </div>
-                            </div>
-                        </div>
-                    </td>
-                </tr>
-                
-                <tr class="click-row" data-status="pre" data-ev="pos" data-strong="yes" onclick="toggleDetail('detail-FB0882', this)">
-                    <td>FB0882</td>
-                    <td style="max-width:130px;overflow:hidden;text-overflow:ellipsis;" title="日本天皇盃">日本天皇盃</td>
-                    <td><strong>FC橫濱</strong></td>
-                    <td><strong>橫濱水手</strong></td>
-                    <td>18:00</td>
-                    <td>
-                        <span class="tag">未開賽</span>
-                    </td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td><strong>9.5</strong></td>
-                    <td>1.75</td>
-                    <td>1.95</td>
-                    <td>9.21</td>
-                    <td>
-                        <strong>細</strong>
-                    </td>
-                    <td class="ev-pos" title="期望回報：每投注 $100 的長期預期盈虧">
-                        +9.2%
-                    </td>
-                    <td>
-                        <span class="tag tag-risk-med">中</span>
-                        
-                    </td>
-                    <td>57.0</td>
-                    <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#9ab0c6;" title="FC橫濱 同 橫濱水手 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 兩隊半斤八両，呢場好大機會係拉鋸戰。 盃賽一場過，緊張程度自動加乘，角球隨時多幾粒。 模型 9.21 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。">💬 FC橫濱 同 橫濱水手 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 兩隊半斤八両，呢場好大機會係拉鋸戰。 盃賽一場過，緊張程度自動加乘，角球隨時多幾粒。 模型 9.21 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。</td>
-                </tr>
-                <!-- 展開詳情行 -->
-                <tr class="match-detail" id="detail-FB0882">
-                    <td colspan="17">
-                        <div class="detail-inner">
-                            <div style="background:rgba(255,196,0,0.07);border-left:4px solid #ffc400;padding:10px 14px;border-radius:6px;margin-bottom:14px;font-size:13px;line-height:1.8;color:#d8c89a;">
-                                💬 <strong>評語：</strong>FC橫濱 同 橫濱水手 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 兩隊半斤八両，呢場好大機會係拉鋸戰。 盃賽一場過，緊張程度自動加乘，角球隨時多幾粒。 模型 9.21 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。
-                            </div>
-                            <div class="detail-grid">
-                                <!-- 左欄：初盤/走地 EV 分析 -->
-                                <div class="detail-section">
-                                    <h4>
-                                        初盤 EV 分析
-                                    </h4>
-                                    <table>
-                                        <tr>
-                                            <td style="color:#7a8a9a;">盤口</td>
-                                            <td style="color:#7a8a9a;">賠率</td>
-                                            <td style="color:#7a8a9a;">客觀機率</td>
-                                            <td style="color:#7a8a9a;">EV</td>
-                                            <td style="color:#7a8a9a;">建議</td>
-                                        </tr>
-                                        
-                                        <tr>
-                                            <td>大 9.5</td>
-                                            <td>1.75</td>
-                                            <td>44.02%</td>
-                                            <td class="ev-neg">-23.0%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        <tr>
-                                            <td>細 9.5</td>
-                                            <td>1.95</td>
-                                            <td>55.98%</td>
-                                            <td class="ev-pos">+9.2%</td>
-                                            <td><span class="tag tag-hot">+EV</span></td>
-                                        </tr>
-                                        
-                                    </table>
-
-                                    <h4 style="margin-top:16px;">戰術風格</h4>
-                                    <p style="font-size:12px;line-height:1.8;color:#a0b0c0;">雙方戰術風格接近，邊路與中路攻防交替，角球產出取決於開局後的戰術調整與比賽狀態。</p>
-                                    <div style="margin-top:8px;">
-                                        <span class="tag">主隊: 中路控球型</span>
-                                        <span class="tag">客隊: 中路控球型</span>
-                                        <span class="tag">戰術倍率: 1.0</span>
-                                        <span class="tag tag-hot">盃賽 ×0.97</span>
-                                    </div>
-                                </div>
-
-                                <!-- 右欄：即時戰術數據 -->
-                                <div class="detail-section">
-                                    
-
-                                    <h4 style="margin-top:16px;">模型參數</h4>
-                                    <table>
-                                        <tr><td style="color:#7a8a9a;">基礎 xC（主+客）</td><td>4.94 + 4.56</td></tr>
-                                        <tr><td style="color:#7a8a9a;">初始 xC</td><td>9.21</td></tr>
-                                        
-                                        <tr><td style="color:#7a8a9a;">近況數據</td>
-                                            <td>主 0 場 (均-) / 客 0 場 (均-)</td>
-                                        </tr>
-                                    </table>
-                                </div>
-                            </div>
-                        </div>
-                    </td>
-                </tr>
-                
-                <tr class="click-row" data-status="pre" data-ev="neg" data-strong="no" onclick="toggleDetail('detail-FB0900', this)">
-                    <td>FB0900</td>
-                    <td style="max-width:130px;overflow:hidden;text-overflow:ellipsis;" title="泰國甲組聯賽">泰國甲組聯賽</td>
-                    <td><strong>拉西薩萊聯</strong></td>
-                    <td><strong>巴蜀</strong></td>
-                    <td>19:00</td>
-                    <td>
-                        <span class="tag">未開賽</span>
-                    </td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td><strong>9.5</strong></td>
-                    <td>1.85</td>
-                    <td>1.85</td>
-                    <td>9.5</td>
-                    <td>
-                        <strong>細</strong>
-                    </td>
-                    <td class="ev-neg" title="期望回報：每投注 $100 的長期預期盈虧">
-                        -3.5%
-                    </td>
-                    <td>
-                        <span class="tag tag-risk-med">中</span>
-                        
-                    </td>
-                    <td>51.7</td>
-                    <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#9ab0c6;" title="拉西薩萊聯 對 巴蜀 冇近況參考，唯有睇盤口說話：馬會開咩線，佢哋心裏都有數。 雙方實力唔懸殊，你攻我往節奏應該唔慢。 模型 9.5 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。">💬 拉西薩萊聯 對 巴蜀 冇近況參考，唯有睇盤口說話：馬會開咩線，佢哋心裏都有數。 雙方實力唔懸殊，你攻我往節奏應該唔慢。 模型 9.5 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。</td>
-                </tr>
-                <!-- 展開詳情行 -->
-                <tr class="match-detail" id="detail-FB0900">
-                    <td colspan="17">
-                        <div class="detail-inner">
-                            <div style="background:rgba(255,196,0,0.07);border-left:4px solid #ffc400;padding:10px 14px;border-radius:6px;margin-bottom:14px;font-size:13px;line-height:1.8;color:#d8c89a;">
-                                💬 <strong>評語：</strong>拉西薩萊聯 對 巴蜀 冇近況參考，唯有睇盤口說話：馬會開咩線，佢哋心裏都有數。 雙方實力唔懸殊，你攻我往節奏應該唔慢。 模型 9.5 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。
-                            </div>
-                            <div class="detail-grid">
-                                <!-- 左欄：初盤/走地 EV 分析 -->
-                                <div class="detail-section">
-                                    <h4>
-                                        初盤 EV 分析
-                                    </h4>
-                                    <table>
-                                        <tr>
-                                            <td style="color:#7a8a9a;">盤口</td>
-                                            <td style="color:#7a8a9a;">賠率</td>
-                                            <td style="color:#7a8a9a;">客觀機率</td>
-                                            <td style="color:#7a8a9a;">EV</td>
-                                            <td style="color:#7a8a9a;">建議</td>
-                                        </tr>
-                                        
-                                        <tr>
-                                            <td>大 9.5</td>
-                                            <td>1.85</td>
-                                            <td>47.82%</td>
-                                            <td class="ev-neg">-11.5%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        <tr>
-                                            <td>細 9.5</td>
-                                            <td>1.85</td>
-                                            <td>52.18%</td>
-                                            <td class="ev-neg">-3.5%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        
-                                    </table>
-
-                                    <h4 style="margin-top:16px;">戰術風格</h4>
-                                    <p style="font-size:12px;line-height:1.8;color:#a0b0c0;">雙方戰術風格接近，邊路與中路攻防交替，角球產出取決於開局後的戰術調整與比賽狀態。</p>
-                                    <div style="margin-top:8px;">
-                                        <span class="tag">主隊: 中路控球型</span>
-                                        <span class="tag">客隊: 中路控球型</span>
-                                        <span class="tag">戰術倍率: 1.0</span>
-                                        
-                                    </div>
-                                </div>
-
-                                <!-- 右欄：即時戰術數據 -->
-                                <div class="detail-section">
-                                    
-
-                                    <h4 style="margin-top:16px;">模型參數</h4>
-                                    <table>
-                                        <tr><td style="color:#7a8a9a;">基礎 xC（主+客）</td><td>4.94 + 4.56</td></tr>
-                                        <tr><td style="color:#7a8a9a;">初始 xC</td><td>9.5</td></tr>
-                                        
-                                        <tr><td style="color:#7a8a9a;">近況數據</td>
-                                            <td>主 0 場 (均-) / 客 0 場 (均-)</td>
-                                        </tr>
-                                    </table>
-                                </div>
-                            </div>
-                        </div>
-                    </td>
-                </tr>
-                
-                <tr class="click-row" data-status="pre" data-ev="neg" data-strong="no" onclick="toggleDetail('detail-FB0901', this)">
-                    <td>FB0901</td>
-                    <td style="max-width:130px;overflow:hidden;text-overflow:ellipsis;" title="泰國甲組聯賽">泰國甲組聯賽</td>
-                    <td><strong>素可泰</strong></td>
-                    <td><strong>巴吞聯</strong></td>
-                    <td>19:30</td>
-                    <td>
-                        <span class="tag">未開賽</span>
-                    </td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td><strong>9.5</strong></td>
-                    <td>2.07</td>
-                    <td>1.67</td>
-                    <td>9.5</td>
-                    <td>
-                        <strong>大</strong>
-                    </td>
-                    <td class="ev-neg" title="期望回報：每投注 $100 的長期預期盈虧">
-                        -1.0%
-                    </td>
-                    <td>
-                        <span class="tag tag-risk-med">中</span>
-                        
-                    </td>
-                    <td>51.7</td>
-                    <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#9ab0c6;" title="素可泰 同 巴吞聯 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 雙方實力唔懸殊，你攻我往節奏應該唔慢。 模型 9.5 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。">💬 素可泰 同 巴吞聯 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 雙方實力唔懸殊，你攻我往節奏應該唔慢。 模型 9.5 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。</td>
-                </tr>
-                <!-- 展開詳情行 -->
-                <tr class="match-detail" id="detail-FB0901">
-                    <td colspan="17">
-                        <div class="detail-inner">
-                            <div style="background:rgba(255,196,0,0.07);border-left:4px solid #ffc400;padding:10px 14px;border-radius:6px;margin-bottom:14px;font-size:13px;line-height:1.8;color:#d8c89a;">
-                                💬 <strong>評語：</strong>素可泰 同 巴吞聯 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 雙方實力唔懸殊，你攻我往節奏應該唔慢。 模型 9.5 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。
-                            </div>
-                            <div class="detail-grid">
-                                <!-- 左欄：初盤/走地 EV 分析 -->
-                                <div class="detail-section">
-                                    <h4>
-                                        初盤 EV 分析
-                                    </h4>
-                                    <table>
-                                        <tr>
-                                            <td style="color:#7a8a9a;">盤口</td>
-                                            <td style="color:#7a8a9a;">賠率</td>
-                                            <td style="color:#7a8a9a;">客觀機率</td>
-                                            <td style="color:#7a8a9a;">EV</td>
-                                            <td style="color:#7a8a9a;">建議</td>
-                                        </tr>
-                                        
-                                        <tr>
-                                            <td>大 9.5</td>
-                                            <td>2.07</td>
-                                            <td>47.82%</td>
-                                            <td class="ev-neg">-1.0%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        <tr>
-                                            <td>細 9.5</td>
-                                            <td>1.67</td>
-                                            <td>52.18%</td>
-                                            <td class="ev-neg">-12.9%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        
-                                    </table>
-
-                                    <h4 style="margin-top:16px;">戰術風格</h4>
-                                    <p style="font-size:12px;line-height:1.8;color:#a0b0c0;">雙方戰術風格接近，邊路與中路攻防交替，角球產出取決於開局後的戰術調整與比賽狀態。</p>
-                                    <div style="margin-top:8px;">
-                                        <span class="tag">主隊: 中路控球型</span>
-                                        <span class="tag">客隊: 中路控球型</span>
-                                        <span class="tag">戰術倍率: 1.0</span>
-                                        
-                                    </div>
-                                </div>
-
-                                <!-- 右欄：即時戰術數據 -->
-                                <div class="detail-section">
-                                    
-
-                                    <h4 style="margin-top:16px;">模型參數</h4>
-                                    <table>
-                                        <tr><td style="color:#7a8a9a;">基礎 xC（主+客）</td><td>4.94 + 4.56</td></tr>
-                                        <tr><td style="color:#7a8a9a;">初始 xC</td><td>9.5</td></tr>
-                                        
-                                        <tr><td style="color:#7a8a9a;">近況數據</td>
-                                            <td>主 0 場 (均-) / 客 0 場 (均-)</td>
-                                        </tr>
-                                    </table>
-                                </div>
-                            </div>
-                        </div>
-                    </td>
-                </tr>
-                
-                <tr class="click-row" data-status="pre" data-ev="pos" data-strong="no" onclick="toggleDetail('detail-FB0902', this)">
-                    <td>FB0902</td>
-                    <td style="max-width:130px;overflow:hidden;text-overflow:ellipsis;" title="泰國甲組聯賽">泰國甲組聯賽</td>
-                    <td><strong>烏泰他尼</strong></td>
-                    <td><strong>武里南聯</strong></td>
-                    <td>20:00</td>
-                    <td>
-                        <span class="tag">未開賽</span>
-                    </td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td><strong>10.5</strong></td>
-                    <td>2.12</td>
-                    <td>1.64</td>
-                    <td>10.5</td>
-                    <td>
-                        <strong>大</strong>
-                    </td>
-                    <td class="ev-pos" title="期望回報：每投注 $100 的長期預期盈虧">
-                        +1.6%
-                    </td>
-                    <td>
-                        <span class="tag tag-risk-med">中</span>
-                        
-                    </td>
-                    <td>51.7</td>
-                    <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#9ab0c6;" title="烏泰他尼 同 武里南聯 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 兩隊半斤八両，呢場好大機會係拉鋸戰。 模型 10.5 粒同馬會 10.5 線大眼望小眼，呢場係睇運氣級別。">💬 烏泰他尼 同 武里南聯 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 兩隊半斤八両，呢場好大機會係拉鋸戰。 模型 10.5 粒同馬會 10.5 線大眼望小眼，呢場係睇運氣級別。</td>
-                </tr>
-                <!-- 展開詳情行 -->
-                <tr class="match-detail" id="detail-FB0902">
-                    <td colspan="17">
-                        <div class="detail-inner">
-                            <div style="background:rgba(255,196,0,0.07);border-left:4px solid #ffc400;padding:10px 14px;border-radius:6px;margin-bottom:14px;font-size:13px;line-height:1.8;color:#d8c89a;">
-                                💬 <strong>評語：</strong>烏泰他尼 同 武里南聯 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 兩隊半斤八両，呢場好大機會係拉鋸戰。 模型 10.5 粒同馬會 10.5 線大眼望小眼，呢場係睇運氣級別。
-                            </div>
-                            <div class="detail-grid">
-                                <!-- 左欄：初盤/走地 EV 分析 -->
-                                <div class="detail-section">
-                                    <h4>
-                                        初盤 EV 分析
-                                    </h4>
-                                    <table>
-                                        <tr>
-                                            <td style="color:#7a8a9a;">盤口</td>
-                                            <td style="color:#7a8a9a;">賠率</td>
-                                            <td style="color:#7a8a9a;">客觀機率</td>
-                                            <td style="color:#7a8a9a;">EV</td>
-                                            <td style="color:#7a8a9a;">建議</td>
-                                        </tr>
-                                        
-                                        <tr>
-                                            <td>大 10.5</td>
-                                            <td>2.12</td>
-                                            <td>47.93%</td>
-                                            <td class="ev-pos">+1.6%</td>
-                                            <td><span class="tag tag-hot">+EV</span></td>
-                                        </tr>
-                                        <tr>
-                                            <td>細 10.5</td>
-                                            <td>1.64</td>
-                                            <td>52.07%</td>
-                                            <td class="ev-neg">-14.6%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        
-                                    </table>
-
-                                    <h4 style="margin-top:16px;">戰術風格</h4>
-                                    <p style="font-size:12px;line-height:1.8;color:#a0b0c0;">雙方戰術風格接近，邊路與中路攻防交替，角球產出取決於開局後的戰術調整與比賽狀態。</p>
-                                    <div style="margin-top:8px;">
-                                        <span class="tag">主隊: 中路控球型</span>
-                                        <span class="tag">客隊: 中路控球型</span>
-                                        <span class="tag">戰術倍率: 1.0</span>
-                                        
-                                    </div>
-                                </div>
-
-                                <!-- 右欄：即時戰術數據 -->
-                                <div class="detail-section">
-                                    
-
-                                    <h4 style="margin-top:16px;">模型參數</h4>
-                                    <table>
-                                        <tr><td style="color:#7a8a9a;">基礎 xC（主+客）</td><td>5.46 + 5.04</td></tr>
-                                        <tr><td style="color:#7a8a9a;">初始 xC</td><td>10.5</td></tr>
-                                        
-                                        <tr><td style="color:#7a8a9a;">近況數據</td>
-                                            <td>主 0 場 (均-) / 客 0 場 (均-)</td>
-                                        </tr>
-                                    </table>
-                                </div>
-                            </div>
-                        </div>
-                    </td>
-                </tr>
-                
-                <tr class="click-row" data-status="pre" data-ev="neg" data-strong="no" onclick="toggleDetail('detail-FB0891', this)">
-                    <td>FB0891</td>
-                    <td style="max-width:130px;overflow:hidden;text-overflow:ellipsis;" title="阿聯酋職業聯賽">阿聯酋職業聯賽</td>
-                    <td><strong>卡爾巴FC</strong></td>
-                    <td><strong>賓尼耶斯</strong></td>
-                    <td>20:50</td>
-                    <td>
-                        <span class="tag">未開賽</span>
-                    </td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td><strong>9.5</strong></td>
-                    <td>1.84</td>
-                    <td>1.86</td>
-                    <td>9.5</td>
-                    <td>
-                        <strong>細</strong>
-                    </td>
-                    <td class="ev-neg" title="期望回報：每投注 $100 的長期預期盈虧">
-                        -2.9%
-                    </td>
-                    <td>
-                        <span class="tag tag-risk-med">中</span>
-                        
-                    </td>
-                    <td>51.7</td>
-                    <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#9ab0c6;" title="卡爾巴FC 同 賓尼耶斯 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 兩隊半斤八両，呢場好大機會係拉鋸戰。 模型 9.5 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。">💬 卡爾巴FC 同 賓尼耶斯 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 兩隊半斤八両，呢場好大機會係拉鋸戰。 模型 9.5 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。</td>
-                </tr>
-                <!-- 展開詳情行 -->
-                <tr class="match-detail" id="detail-FB0891">
-                    <td colspan="17">
-                        <div class="detail-inner">
-                            <div style="background:rgba(255,196,0,0.07);border-left:4px solid #ffc400;padding:10px 14px;border-radius:6px;margin-bottom:14px;font-size:13px;line-height:1.8;color:#d8c89a;">
-                                💬 <strong>評語：</strong>卡爾巴FC 同 賓尼耶斯 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 兩隊半斤八両，呢場好大機會係拉鋸戰。 模型 9.5 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。
-                            </div>
-                            <div class="detail-grid">
-                                <!-- 左欄：初盤/走地 EV 分析 -->
-                                <div class="detail-section">
-                                    <h4>
-                                        初盤 EV 分析
-                                    </h4>
-                                    <table>
-                                        <tr>
-                                            <td style="color:#7a8a9a;">盤口</td>
-                                            <td style="color:#7a8a9a;">賠率</td>
-                                            <td style="color:#7a8a9a;">客觀機率</td>
-                                            <td style="color:#7a8a9a;">EV</td>
-                                            <td style="color:#7a8a9a;">建議</td>
-                                        </tr>
-                                        
-                                        <tr>
-                                            <td>大 9.5</td>
-                                            <td>1.84</td>
-                                            <td>47.82%</td>
-                                            <td class="ev-neg">-12.0%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        <tr>
-                                            <td>細 9.5</td>
-                                            <td>1.86</td>
-                                            <td>52.18%</td>
-                                            <td class="ev-neg">-2.9%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        
-                                    </table>
-
-                                    <h4 style="margin-top:16px;">戰術風格</h4>
-                                    <p style="font-size:12px;line-height:1.8;color:#a0b0c0;">雙方戰術風格接近，邊路與中路攻防交替，角球產出取決於開局後的戰術調整與比賽狀態。</p>
-                                    <div style="margin-top:8px;">
-                                        <span class="tag">主隊: 中路控球型</span>
-                                        <span class="tag">客隊: 中路控球型</span>
-                                        <span class="tag">戰術倍率: 1.0</span>
-                                        
-                                    </div>
-                                </div>
-
-                                <!-- 右欄：即時戰術數據 -->
-                                <div class="detail-section">
-                                    
-
-                                    <h4 style="margin-top:16px;">模型參數</h4>
-                                    <table>
-                                        <tr><td style="color:#7a8a9a;">基礎 xC（主+客）</td><td>4.94 + 4.56</td></tr>
-                                        <tr><td style="color:#7a8a9a;">初始 xC</td><td>9.5</td></tr>
-                                        
-                                        <tr><td style="color:#7a8a9a;">近況數據</td>
-                                            <td>主 0 場 (均-) / 客 0 場 (均-)</td>
-                                        </tr>
-                                    </table>
-                                </div>
-                            </div>
-                        </div>
-                    </td>
-                </tr>
-                
-                <tr class="click-row" data-status="pre" data-ev="pos" data-strong="yes" onclick="toggleDetail('detail-FB0890', this)">
-                    <td>FB0890</td>
-                    <td style="max-width:130px;overflow:hidden;text-overflow:ellipsis;" title="阿聯酋職業聯賽">阿聯酋職業聯賽</td>
-                    <td><strong>哈塔會</strong></td>
-                    <td><strong>杜拜聯FC</strong></td>
-                    <td>20:50</td>
-                    <td>
-                        <span class="tag">未開賽</span>
-                    </td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td><strong>10.5</strong></td>
-                    <td>2.22</td>
-                    <td>1.58</td>
-                    <td>10.5</td>
-                    <td>
-                        <strong>大</strong>
-                    </td>
-                    <td class="ev-pos" title="期望回報：每投注 $100 的長期預期盈虧">
-                        +6.4%
-                    </td>
-                    <td>
-                        <span class="tag tag-risk-med">中</span>
-                        
-                    </td>
-                    <td>51.7</td>
-                    <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#9ab0c6;" title="哈塔會 同 杜拜聯FC 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 兩隊半斤八両，呢場好大機會係拉鋸戰。 模型 10.5 粒同馬會 10.5 線大眼望小眼，呢場係睇運氣級別。">💬 哈塔會 同 杜拜聯FC 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 兩隊半斤八両，呢場好大機會係拉鋸戰。 模型 10.5 粒同馬會 10.5 線大眼望小眼，呢場係睇運氣級別。</td>
-                </tr>
-                <!-- 展開詳情行 -->
-                <tr class="match-detail" id="detail-FB0890">
-                    <td colspan="17">
-                        <div class="detail-inner">
-                            <div style="background:rgba(255,196,0,0.07);border-left:4px solid #ffc400;padding:10px 14px;border-radius:6px;margin-bottom:14px;font-size:13px;line-height:1.8;color:#d8c89a;">
-                                💬 <strong>評語：</strong>哈塔會 同 杜拜聯FC 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 兩隊半斤八両，呢場好大機會係拉鋸戰。 模型 10.5 粒同馬會 10.5 線大眼望小眼，呢場係睇運氣級別。
-                            </div>
-                            <div class="detail-grid">
-                                <!-- 左欄：初盤/走地 EV 分析 -->
-                                <div class="detail-section">
-                                    <h4>
-                                        初盤 EV 分析
-                                    </h4>
-                                    <table>
-                                        <tr>
-                                            <td style="color:#7a8a9a;">盤口</td>
-                                            <td style="color:#7a8a9a;">賠率</td>
-                                            <td style="color:#7a8a9a;">客觀機率</td>
-                                            <td style="color:#7a8a9a;">EV</td>
-                                            <td style="color:#7a8a9a;">建議</td>
-                                        </tr>
-                                        
-                                        <tr>
-                                            <td>大 10.5</td>
-                                            <td>2.22</td>
-                                            <td>47.93%</td>
-                                            <td class="ev-pos">+6.4%</td>
-                                            <td><span class="tag tag-hot">+EV</span></td>
-                                        </tr>
-                                        <tr>
-                                            <td>細 10.5</td>
-                                            <td>1.58</td>
-                                            <td>52.07%</td>
-                                            <td class="ev-neg">-17.7%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        
-                                    </table>
-
-                                    <h4 style="margin-top:16px;">戰術風格</h4>
-                                    <p style="font-size:12px;line-height:1.8;color:#a0b0c0;">雙方戰術風格接近，邊路與中路攻防交替，角球產出取決於開局後的戰術調整與比賽狀態。</p>
-                                    <div style="margin-top:8px;">
-                                        <span class="tag">主隊: 中路控球型</span>
-                                        <span class="tag">客隊: 中路控球型</span>
-                                        <span class="tag">戰術倍率: 1.0</span>
-                                        
-                                    </div>
-                                </div>
-
-                                <!-- 右欄：即時戰術數據 -->
-                                <div class="detail-section">
-                                    
-
-                                    <h4 style="margin-top:16px;">模型參數</h4>
-                                    <table>
-                                        <tr><td style="color:#7a8a9a;">基礎 xC（主+客）</td><td>5.46 + 5.04</td></tr>
-                                        <tr><td style="color:#7a8a9a;">初始 xC</td><td>10.5</td></tr>
-                                        
-                                        <tr><td style="color:#7a8a9a;">近況數據</td>
-                                            <td>主 0 場 (均-) / 客 0 場 (均-)</td>
-                                        </tr>
-                                    </table>
-                                </div>
-                            </div>
-                        </div>
-                    </td>
-                </tr>
-                
-                <tr class="click-row" data-status="pre" data-ev="neg" data-strong="no" onclick="toggleDetail('detail-FB0874', this)">
-                    <td>FB0874</td>
-                    <td style="max-width:130px;overflow:hidden;text-overflow:ellipsis;" title="埃及超級聯賽">埃及超級聯賽</td>
-                    <td><strong>馬斯里</strong></td>
-                    <td><strong>艾古納</strong></td>
-                    <td>23:00</td>
-                    <td>
-                        <span class="tag">未開賽</span>
-                    </td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td><strong>9.5</strong></td>
-                    <td>2.22</td>
-                    <td>1.58</td>
-                    <td>8.94</td>
-                    <td>
-                        <strong>細</strong>
-                    </td>
-                    <td class="ev-neg" title="期望回報：每投注 $100 的長期預期盈虧">
-                        -5.9%
-                    </td>
-                    <td>
-                        <span class="tag tag-risk-low">低</span>
-                    </td>
-                    <td>57.0</td>
-                    <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#9ab0c6;" title="艾古納 一味打邊路傳中，馬斯里 後防唔忙得閒，安全波照例踢出底線——角球就係咁嚟嘅。 睇近期產出，馬斯里 明顯撳住 艾古納 嚟打，除非戰局有變，否則圍攻場面唔少。 模型 8.94 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。">💬 艾古納 一味打邊路傳中，馬斯里 後防唔忙得閒，安全波照例踢出底線——角球就係咁嚟嘅。 睇近期產出，馬斯里 明顯撳住 艾古納 嚟打，除非戰局有變，否則圍攻場面唔少。 模型 8.94 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。</td>
-                </tr>
-                <!-- 展開詳情行 -->
-                <tr class="match-detail" id="detail-FB0874">
-                    <td colspan="17">
-                        <div class="detail-inner">
-                            <div style="background:rgba(255,196,0,0.07);border-left:4px solid #ffc400;padding:10px 14px;border-radius:6px;margin-bottom:14px;font-size:13px;line-height:1.8;color:#d8c89a;">
-                                💬 <strong>評語：</strong>艾古納 一味打邊路傳中，馬斯里 後防唔忙得閒，安全波照例踢出底線——角球就係咁嚟嘅。 睇近期產出，馬斯里 明顯撳住 艾古納 嚟打，除非戰局有變，否則圍攻場面唔少。 模型 8.94 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。
-                            </div>
-                            <div class="detail-grid">
-                                <!-- 左欄：初盤/走地 EV 分析 -->
-                                <div class="detail-section">
-                                    <h4>
-                                        初盤 EV 分析
-                                    </h4>
-                                    <table>
-                                        <tr>
-                                            <td style="color:#7a8a9a;">盤口</td>
-                                            <td style="color:#7a8a9a;">賠率</td>
-                                            <td style="color:#7a8a9a;">客觀機率</td>
-                                            <td style="color:#7a8a9a;">EV</td>
-                                            <td style="color:#7a8a9a;">建議</td>
-                                        </tr>
-                                        
-                                        <tr>
-                                            <td>大 9.5</td>
-                                            <td>2.22</td>
-                                            <td>40.47%</td>
-                                            <td class="ev-neg">-10.2%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        <tr>
-                                            <td>細 9.5</td>
-                                            <td>1.58</td>
-                                            <td>59.53%</td>
-                                            <td class="ev-neg">-5.9%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        
-                                    </table>
-
-                                    <h4 style="margin-top:16px;">戰術風格</h4>
-                                    <p style="font-size:12px;line-height:1.8;color:#a0b0c0;">雙方戰術風格接近，邊路與中路攻防交替，角球產出取決於開局後的戰術調整與比賽狀態。</p>
-                                    <div style="margin-top:8px;">
-                                        <span class="tag">主隊: 中路控球型</span>
-                                        <span class="tag">客隊: 邊路突破型</span>
-                                        <span class="tag">戰術倍率: 1.073</span>
-                                        
-                                    </div>
-                                </div>
-
-                                <!-- 右欄：即時戰術數據 -->
-                                <div class="detail-section">
-                                    
-
-                                    <h4 style="margin-top:16px;">模型參數</h4>
-                                    <table>
-                                        <tr><td style="color:#7a8a9a;">基礎 xC（主+客）</td><td>4.94 + 2.0</td></tr>
-                                        <tr><td style="color:#7a8a9a;">初始 xC</td><td>8.94</td></tr>
-                                        
-                                        <tr><td style="color:#7a8a9a;">近況數據</td>
-                                            <td>主 0 場 (均0.0) / 客 3 場 (均7.33)</td>
-                                        </tr>
-                                    </table>
-                                </div>
-                            </div>
-                        </div>
-                    </td>
-                </tr>
-                
-                <tr class="click-row" data-status="pre" data-ev="neg" data-strong="no" onclick="toggleDetail('detail-FB0892', this)">
-                    <td>FB0892</td>
-                    <td style="max-width:130px;overflow:hidden;text-overflow:ellipsis;" title="阿聯酋職業聯賽">阿聯酋職業聯賽</td>
-                    <td><strong>阿吉曼會</strong></td>
-                    <td><strong>艾華斯爾</strong></td>
-                    <td>23:35</td>
-                    <td>
-                        <span class="tag">未開賽</span>
-                    </td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td><strong>10.5</strong></td>
-                    <td>1.91</td>
-                    <td>1.79</td>
-                    <td>10.5</td>
-                    <td>
-                        <strong>細</strong>
-                    </td>
-                    <td class="ev-neg" title="期望回報：每投注 $100 的長期預期盈虧">
-                        -6.8%
-                    </td>
-                    <td>
-                        <span class="tag tag-risk-med">中</span>
-                        
-                    </td>
-                    <td>51.7</td>
-                    <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#9ab0c6;" title="阿吉曼會 同 艾華斯爾 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 兩隊半斤八両，呢場好大機會係拉鋸戰。 模型 10.5 粒同馬會 10.5 線大眼望小眼，呢場係睇運氣級別。">💬 阿吉曼會 同 艾華斯爾 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 兩隊半斤八両，呢場好大機會係拉鋸戰。 模型 10.5 粒同馬會 10.5 線大眼望小眼，呢場係睇運氣級別。</td>
-                </tr>
-                <!-- 展開詳情行 -->
-                <tr class="match-detail" id="detail-FB0892">
-                    <td colspan="17">
-                        <div class="detail-inner">
-                            <div style="background:rgba(255,196,0,0.07);border-left:4px solid #ffc400;padding:10px 14px;border-radius:6px;margin-bottom:14px;font-size:13px;line-height:1.8;color:#d8c89a;">
-                                💬 <strong>評語：</strong>阿吉曼會 同 艾華斯爾 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 兩隊半斤八両，呢場好大機會係拉鋸戰。 模型 10.5 粒同馬會 10.5 線大眼望小眼，呢場係睇運氣級別。
-                            </div>
-                            <div class="detail-grid">
-                                <!-- 左欄：初盤/走地 EV 分析 -->
-                                <div class="detail-section">
-                                    <h4>
-                                        初盤 EV 分析
-                                    </h4>
-                                    <table>
-                                        <tr>
-                                            <td style="color:#7a8a9a;">盤口</td>
-                                            <td style="color:#7a8a9a;">賠率</td>
-                                            <td style="color:#7a8a9a;">客觀機率</td>
-                                            <td style="color:#7a8a9a;">EV</td>
-                                            <td style="color:#7a8a9a;">建議</td>
-                                        </tr>
-                                        
-                                        <tr>
-                                            <td>大 10.5</td>
-                                            <td>1.91</td>
-                                            <td>47.93%</td>
-                                            <td class="ev-neg">-8.5%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        <tr>
-                                            <td>細 10.5</td>
-                                            <td>1.79</td>
-                                            <td>52.07%</td>
-                                            <td class="ev-neg">-6.8%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        
-                                    </table>
-
-                                    <h4 style="margin-top:16px;">戰術風格</h4>
-                                    <p style="font-size:12px;line-height:1.8;color:#a0b0c0;">雙方戰術風格接近，邊路與中路攻防交替，角球產出取決於開局後的戰術調整與比賽狀態。</p>
-                                    <div style="margin-top:8px;">
-                                        <span class="tag">主隊: 中路控球型</span>
-                                        <span class="tag">客隊: 中路控球型</span>
-                                        <span class="tag">戰術倍率: 1.0</span>
-                                        
-                                    </div>
-                                </div>
-
-                                <!-- 右欄：即時戰術數據 -->
-                                <div class="detail-section">
-                                    
-
-                                    <h4 style="margin-top:16px;">模型參數</h4>
-                                    <table>
-                                        <tr><td style="color:#7a8a9a;">基礎 xC（主+客）</td><td>5.46 + 5.04</td></tr>
-                                        <tr><td style="color:#7a8a9a;">初始 xC</td><td>10.5</td></tr>
-                                        
-                                        <tr><td style="color:#7a8a9a;">近況數據</td>
-                                            <td>主 0 場 (均-) / 客 0 場 (均-)</td>
-                                        </tr>
-                                    </table>
-                                </div>
-                            </div>
-                        </div>
-                    </td>
-                </tr>
-                
-                <tr class="click-row" data-status="pre" data-ev="neg" data-strong="no" onclick="toggleDetail('detail-FB0908', this)">
-                    <td>FB0908</td>
-                    <td style="max-width:130px;overflow:hidden;text-overflow:ellipsis;" title="盃賽">盃賽</td>
-                    <td><strong>吉達艾阿里</strong></td>
-                    <td><strong>艾納斯</strong></td>
-                    <td>00:00</td>
-                    <td>
-                        <span class="tag">未開賽</span>
-                    </td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td><strong>10.5</strong></td>
-                    <td>1.93</td>
-                    <td>1.77</td>
-                    <td>10.19</td>
-                    <td>
-                        <strong>細</strong>
-                    </td>
-                    <td class="ev-neg" title="期望回報：每投注 $100 的長期預期盈虧">
-                        -1.0%
-                    </td>
-                    <td>
-                        <span class="tag tag-risk-med">中</span>
-                        
-                    </td>
-                    <td>57.0</td>
-                    <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#9ab0c6;" title="吉達艾阿里 同 艾納斯 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 雙方實力唔懸殊，你攻我往節奏應該唔慢。 盃賽一場過，緊張程度自動加乘，角球隨時多幾粒。 模型 10.19 粒同馬會 10.5 線大眼望小眼，呢場係睇運氣級別。">💬 吉達艾阿里 同 艾納斯 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 雙方實力唔懸殊，你攻我往節奏應該唔慢。 盃賽一場過，緊張程度自動加乘，角球隨時多幾粒。 模型 10.19 粒同馬會 10.5 線大眼望小眼，呢場係睇運氣級別。</td>
-                </tr>
-                <!-- 展開詳情行 -->
-                <tr class="match-detail" id="detail-FB0908">
-                    <td colspan="17">
-                        <div class="detail-inner">
-                            <div style="background:rgba(255,196,0,0.07);border-left:4px solid #ffc400;padding:10px 14px;border-radius:6px;margin-bottom:14px;font-size:13px;line-height:1.8;color:#d8c89a;">
-                                💬 <strong>評語：</strong>吉達艾阿里 同 艾納斯 呢場近況數據欠奉，分析佢哋好似開盲盒——不過盲盒都有盲盒嘅刺激。 雙方實力唔懸殊，你攻我往節奏應該唔慢。 盃賽一場過，緊張程度自動加乘，角球隨時多幾粒。 模型 10.19 粒同馬會 10.5 線大眼望小眼，呢場係睇運氣級別。
-                            </div>
-                            <div class="detail-grid">
-                                <!-- 左欄：初盤/走地 EV 分析 -->
-                                <div class="detail-section">
-                                    <h4>
-                                        初盤 EV 分析
-                                    </h4>
-                                    <table>
-                                        <tr>
-                                            <td style="color:#7a8a9a;">盤口</td>
-                                            <td style="color:#7a8a9a;">賠率</td>
-                                            <td style="color:#7a8a9a;">客觀機率</td>
-                                            <td style="color:#7a8a9a;">EV</td>
-                                            <td style="color:#7a8a9a;">建議</td>
-                                        </tr>
-                                        
-                                        <tr>
-                                            <td>大 10.5</td>
-                                            <td>1.93</td>
-                                            <td>44.07%</td>
-                                            <td class="ev-neg">-14.9%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        <tr>
-                                            <td>細 10.5</td>
-                                            <td>1.77</td>
-                                            <td>55.93%</td>
-                                            <td class="ev-neg">-1.0%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        
-                                    </table>
-
-                                    <h4 style="margin-top:16px;">戰術風格</h4>
-                                    <p style="font-size:12px;line-height:1.8;color:#a0b0c0;">雙方戰術風格接近，邊路與中路攻防交替，角球產出取決於開局後的戰術調整與比賽狀態。</p>
-                                    <div style="margin-top:8px;">
-                                        <span class="tag">主隊: 中路控球型</span>
-                                        <span class="tag">客隊: 中路控球型</span>
-                                        <span class="tag">戰術倍率: 1.0</span>
-                                        <span class="tag tag-hot">盃賽 ×0.97</span>
-                                    </div>
-                                </div>
-
-                                <!-- 右欄：即時戰術數據 -->
-                                <div class="detail-section">
-                                    
-
-                                    <h4 style="margin-top:16px;">模型參數</h4>
-                                    <table>
-                                        <tr><td style="color:#7a8a9a;">基礎 xC（主+客）</td><td>5.46 + 5.04</td></tr>
-                                        <tr><td style="color:#7a8a9a;">初始 xC</td><td>10.19</td></tr>
-                                        
-                                        <tr><td style="color:#7a8a9a;">近況數據</td>
-                                            <td>主 0 場 (均-) / 客 0 場 (均-)</td>
-                                        </tr>
-                                    </table>
-                                </div>
-                            </div>
-                        </div>
-                    </td>
-                </tr>
-                
-                <tr class="click-row" data-status="pre" data-ev="neg" data-strong="no" onclick="toggleDetail('detail-FB0870', this)">
-                    <td>FB0870</td>
-                    <td style="max-width:130px;overflow:hidden;text-overflow:ellipsis;" title="埃及超級聯賽">埃及超級聯賽</td>
-                    <td><strong>索莫哈</strong></td>
-                    <td><strong>金字塔FC</strong></td>
-                    <td>02:00</td>
-                    <td>
-                        <span class="tag">未開賽</span>
-                    </td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td><strong>8.5</strong></td>
-                    <td>1.87</td>
-                    <td>1.83</td>
-                    <td>8.69</td>
-                    <td>
-                        <strong>大</strong>
-                    </td>
-                    <td class="ev-neg" title="期望回報：每投注 $100 的長期預期盈虧">
-                        -6.0%
-                    </td>
-                    <td>
-                        <span class="tag tag-risk-low">低</span>
-                    </td>
-                    <td>51.7</td>
-                    <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#9ab0c6;" title="兩隊都唔算極端，邊路中路輪住攻，角球產出睇當日心情。 客場嘅 金字塔FC 產出反而更惡，索莫哈 後防今日有排忙。 模型 8.69 粒同馬會 8.5 線大眼望小眼，呢場係睇運氣級別。">💬 兩隊都唔算極端，邊路中路輪住攻，角球產出睇當日心情。 客場嘅 金字塔FC 產出反而更惡，索莫哈 後防今日有排忙。 模型 8.69 粒同馬會 8.5 線大眼望小眼，呢場係睇運氣級別。</td>
-                </tr>
-                <!-- 展開詳情行 -->
-                <tr class="match-detail" id="detail-FB0870">
-                    <td colspan="17">
-                        <div class="detail-inner">
-                            <div style="background:rgba(255,196,0,0.07);border-left:4px solid #ffc400;padding:10px 14px;border-radius:6px;margin-bottom:14px;font-size:13px;line-height:1.8;color:#d8c89a;">
-                                💬 <strong>評語：</strong>兩隊都唔算極端，邊路中路輪住攻，角球產出睇當日心情。 客場嘅 金字塔FC 產出反而更惡，索莫哈 後防今日有排忙。 模型 8.69 粒同馬會 8.5 線大眼望小眼，呢場係睇運氣級別。
-                            </div>
-                            <div class="detail-grid">
-                                <!-- 左欄：初盤/走地 EV 分析 -->
-                                <div class="detail-section">
-                                    <h4>
-                                        初盤 EV 分析
-                                    </h4>
-                                    <table>
-                                        <tr>
-                                            <td style="color:#7a8a9a;">盤口</td>
-                                            <td style="color:#7a8a9a;">賠率</td>
-                                            <td style="color:#7a8a9a;">客觀機率</td>
-                                            <td style="color:#7a8a9a;">EV</td>
-                                            <td style="color:#7a8a9a;">建議</td>
-                                        </tr>
-                                        
-                                        <tr>
-                                            <td>大 8.5</td>
-                                            <td>1.87</td>
-                                            <td>50.29%</td>
-                                            <td class="ev-neg">-6.0%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        <tr>
-                                            <td>細 8.5</td>
-                                            <td>1.83</td>
-                                            <td>49.71%</td>
-                                            <td class="ev-neg">-9.0%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        
-                                    </table>
-
-                                    <h4 style="margin-top:16px;">戰術風格</h4>
-                                    <p style="font-size:12px;line-height:1.8;color:#a0b0c0;">雙方均以中路控球為主，邊路威脅有限，預期角球產出偏低，細球機會較大。</p>
-                                    <div style="margin-top:8px;">
-                                        <span class="tag">主隊: 中路控球型</span>
-                                        <span class="tag">客隊: 中路控球型</span>
-                                        <span class="tag">戰術倍率: 1.0281</span>
-                                        
-                                    </div>
-                                </div>
-
-                                <!-- 右欄：即時戰術數據 -->
-                                <div class="detail-section">
-                                    
-
-                                    <h4 style="margin-top:16px;">模型參數</h4>
-                                    <table>
-                                        <tr><td style="color:#7a8a9a;">基礎 xC（主+客）</td><td>2.0 + 7.2</td></tr>
-                                        <tr><td style="color:#7a8a9a;">初始 xC</td><td>8.69</td></tr>
-                                        
-                                        <tr><td style="color:#7a8a9a;">近況數據</td>
-                                            <td>主 1 場 (均1.0) / 客 1 場 (均4.0)</td>
-                                        </tr>
-                                    </table>
-                                </div>
-                            </div>
-                        </div>
-                    </td>
-                </tr>
-                
-                <tr class="click-row" data-status="pre" data-ev="neg" data-strong="no" onclick="toggleDetail('detail-FB0875', this)">
-                    <td>FB0875</td>
-                    <td style="max-width:130px;overflow:hidden;text-overflow:ellipsis;" title="埃及超級聯賽">埃及超級聯賽</td>
-                    <td><strong>扎馬雷克</strong></td>
-                    <td><strong>塔拉雅</strong></td>
-                    <td>02:00</td>
-                    <td>
-                        <span class="tag">未開賽</span>
-                    </td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td><strong>9.5</strong></td>
-                    <td>2.19</td>
-                    <td>1.6</td>
-                    <td>9.19</td>
-                    <td>
-                        <strong>大</strong>
-                    </td>
-                    <td class="ev-neg" title="期望回報：每投注 $100 的長期預期盈虧">
-                        -4.2%
-                    </td>
-                    <td>
-                        <span class="tag tag-risk-low">低</span>
-                    </td>
-                    <td>57.0</td>
-                    <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#9ab0c6;" title="兩隊都唔算極端，邊路中路輪住攻，角球產出睇當日心情。 客場嘅 塔拉雅 產出反而更惡，扎馬雷克 後防今日有排忙。 模型 9.19 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。">💬 兩隊都唔算極端，邊路中路輪住攻，角球產出睇當日心情。 客場嘅 塔拉雅 產出反而更惡，扎馬雷克 後防今日有排忙。 模型 9.19 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。</td>
-                </tr>
-                <!-- 展開詳情行 -->
-                <tr class="match-detail" id="detail-FB0875">
-                    <td colspan="17">
-                        <div class="detail-inner">
-                            <div style="background:rgba(255,196,0,0.07);border-left:4px solid #ffc400;padding:10px 14px;border-radius:6px;margin-bottom:14px;font-size:13px;line-height:1.8;color:#d8c89a;">
-                                💬 <strong>評語：</strong>兩隊都唔算極端，邊路中路輪住攻，角球產出睇當日心情。 客場嘅 塔拉雅 產出反而更惡，扎馬雷克 後防今日有排忙。 模型 9.19 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。
-                            </div>
-                            <div class="detail-grid">
-                                <!-- 左欄：初盤/走地 EV 分析 -->
-                                <div class="detail-section">
-                                    <h4>
-                                        初盤 EV 分析
-                                    </h4>
-                                    <table>
-                                        <tr>
-                                            <td style="color:#7a8a9a;">盤口</td>
-                                            <td style="color:#7a8a9a;">賠率</td>
-                                            <td style="color:#7a8a9a;">客觀機率</td>
-                                            <td style="color:#7a8a9a;">EV</td>
-                                            <td style="color:#7a8a9a;">建議</td>
-                                        </tr>
-                                        
-                                        <tr>
-                                            <td>大 9.5</td>
-                                            <td>2.19</td>
-                                            <td>43.76%</td>
-                                            <td class="ev-neg">-4.2%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        <tr>
-                                            <td>細 9.5</td>
-                                            <td>1.6</td>
-                                            <td>56.24%</td>
-                                            <td class="ev-neg">-10.0%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        
-                                    </table>
-
-                                    <h4 style="margin-top:16px;">戰術風格</h4>
-                                    <p style="font-size:12px;line-height:1.8;color:#a0b0c0;">雙方均以中路控球為主，邊路威脅有限，預期角球產出偏低，細球機會較大。</p>
-                                    <div style="margin-top:8px;">
-                                        <span class="tag">主隊: 中路控球型</span>
-                                        <span class="tag">客隊: 中路控球型</span>
-                                        <span class="tag">戰術倍率: 1.0281</span>
-                                        
-                                    </div>
-                                </div>
-
-                                <!-- 右欄：即時戰術數據 -->
-                                <div class="detail-section">
-                                    
-
-                                    <h4 style="margin-top:16px;">模型參數</h4>
-                                    <table>
-                                        <tr><td style="color:#7a8a9a;">基礎 xC（主+客）</td><td>2.0 + 4.56</td></tr>
-                                        <tr><td style="color:#7a8a9a;">初始 xC</td><td>9.19</td></tr>
-                                        
-                                        <tr><td style="color:#7a8a9a;">近況數據</td>
-                                            <td>主 1 場 (均1.0) / 客 0 場 (均0.0)</td>
-                                        </tr>
-                                    </table>
-                                </div>
-                            </div>
-                        </div>
-                    </td>
-                </tr>
                 
                 <tr class="click-row" data-status="pre" data-ev="pos" data-strong="no" onclick="toggleDetail('detail-FB0903', this)">
                     <td>FB0903</td>
@@ -2905,7 +1567,7 @@
                     </td>
                 </tr>
                 
-                <tr class="click-row" data-status="pre" data-ev="pos" data-strong="no" onclick="toggleDetail('detail-FB0876', this)">
+                <tr class="click-row" data-status="pre" data-ev="pos" data-strong="yes" onclick="toggleDetail('detail-FB0876', this)">
                     <td>FB0876</td>
                     <td style="max-width:130px;overflow:hidden;text-overflow:ellipsis;" title="埃及超級聯賽">埃及超級聯賽</td>
                     <td><strong>亞歷山大港聯</strong></td>
@@ -2917,14 +1579,14 @@
                     <td>-</td>
                     <td>-</td>
                     <td><strong>8.5</strong></td>
-                    <td>1.97</td>
-                    <td>1.74</td>
+                    <td>1.88</td>
+                    <td>1.82</td>
                     <td>7.96</td>
                     <td>
                         <strong>細</strong>
                     </td>
                     <td class="ev-pos" title="期望回報：每投注 $100 的長期預期盈虧">
-                        +4.1%
+                        +8.9%
                     </td>
                     <td>
                         <span class="tag tag-risk-low">低</span>
@@ -2956,16 +1618,16 @@
                                         
                                         <tr>
                                             <td>大 8.5</td>
-                                            <td>1.97</td>
+                                            <td>1.88</td>
                                             <td>40.19%</td>
-                                            <td class="ev-neg">-20.8%</td>
+                                            <td class="ev-neg">-24.4%</td>
                                             <td><span class="tag tag-cold">-EV</span></td>
                                         </tr>
                                         <tr>
                                             <td>細 8.5</td>
-                                            <td>1.74</td>
+                                            <td>1.82</td>
                                             <td>59.81%</td>
-                                            <td class="ev-pos">+4.1%</td>
+                                            <td class="ev-pos">+8.9%</td>
                                             <td><span class="tag tag-hot">+EV</span></td>
                                         </tr>
                                         
@@ -3096,101 +1758,6 @@
                     </td>
                 </tr>
                 
-                <tr class="click-row" data-status="pre" data-ev="neg" data-strong="no" onclick="toggleDetail('detail-FB0877', this)">
-                    <td>FB0877</td>
-                    <td style="max-width:130px;overflow:hidden;text-overflow:ellipsis;" title="埃及超級聯賽">埃及超級聯賽</td>
-                    <td><strong>基利奧帕達陶瓷</strong></td>
-                    <td><strong>艾阿里</strong></td>
-                    <td>02:00</td>
-                    <td>
-                        <span class="tag">未開賽</span>
-                    </td>
-                    <td>-</td>
-                    <td>-</td>
-                    <td><strong>9.5</strong></td>
-                    <td>2.22</td>
-                    <td>1.58</td>
-                    <td>9.21</td>
-                    <td>
-                        <strong>大</strong>
-                    </td>
-                    <td class="ev-neg" title="期望回報：每投注 $100 的長期預期盈虧">
-                        -2.3%
-                    </td>
-                    <td>
-                        <span class="tag tag-risk-low">低</span>
-                    </td>
-                    <td>57.0</td>
-                    <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#9ab0c6;" title="艾阿里 一味打邊路傳中，基利奧帕達陶瓷 後防唔忙得閒，安全波照例踢出底線——角球就係咁嚟嘅。 客場嘅 艾阿里 產出反而更惡，基利奧帕達陶瓷 後防今日有排忙。 模型 9.21 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。">💬 艾阿里 一味打邊路傳中，基利奧帕達陶瓷 後防唔忙得閒，安全波照例踢出底線——角球就係咁嚟嘅。 客場嘅 艾阿里 產出反而更惡，基利奧帕達陶瓷 後防今日有排忙。 模型 9.21 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。</td>
-                </tr>
-                <!-- 展開詳情行 -->
-                <tr class="match-detail" id="detail-FB0877">
-                    <td colspan="17">
-                        <div class="detail-inner">
-                            <div style="background:rgba(255,196,0,0.07);border-left:4px solid #ffc400;padding:10px 14px;border-radius:6px;margin-bottom:14px;font-size:13px;line-height:1.8;color:#d8c89a;">
-                                💬 <strong>評語：</strong>艾阿里 一味打邊路傳中，基利奧帕達陶瓷 後防唔忙得閒，安全波照例踢出底線——角球就係咁嚟嘅。 客場嘅 艾阿里 產出反而更惡，基利奧帕達陶瓷 後防今日有排忙。 模型 9.21 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。
-                            </div>
-                            <div class="detail-grid">
-                                <!-- 左欄：初盤/走地 EV 分析 -->
-                                <div class="detail-section">
-                                    <h4>
-                                        初盤 EV 分析
-                                    </h4>
-                                    <table>
-                                        <tr>
-                                            <td style="color:#7a8a9a;">盤口</td>
-                                            <td style="color:#7a8a9a;">賠率</td>
-                                            <td style="color:#7a8a9a;">客觀機率</td>
-                                            <td style="color:#7a8a9a;">EV</td>
-                                            <td style="color:#7a8a9a;">建議</td>
-                                        </tr>
-                                        
-                                        <tr>
-                                            <td>大 9.5</td>
-                                            <td>2.22</td>
-                                            <td>44.02%</td>
-                                            <td class="ev-neg">-2.3%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        <tr>
-                                            <td>細 9.5</td>
-                                            <td>1.58</td>
-                                            <td>55.98%</td>
-                                            <td class="ev-neg">-11.6%</td>
-                                            <td><span class="tag tag-cold">-EV</span></td>
-                                        </tr>
-                                        
-                                    </table>
-
-                                    <h4 style="margin-top:16px;">戰術風格</h4>
-                                    <p style="font-size:12px;line-height:1.8;color:#a0b0c0;">雙方戰術風格接近，邊路與中路攻防交替，角球產出取決於開局後的戰術調整與比賽狀態。</p>
-                                    <div style="margin-top:8px;">
-                                        <span class="tag">主隊: 中路控球型</span>
-                                        <span class="tag">客隊: 邊路突破型</span>
-                                        <span class="tag">戰術倍率: 1.0934</span>
-                                        
-                                    </div>
-                                </div>
-
-                                <!-- 右欄：即時戰術數據 -->
-                                <div class="detail-section">
-                                    
-
-                                    <h4 style="margin-top:16px;">模型參數</h4>
-                                    <table>
-                                        <tr><td style="color:#7a8a9a;">基礎 xC（主+客）</td><td>2.0 + 5.4</td></tr>
-                                        <tr><td style="color:#7a8a9a;">初始 xC</td><td>9.21</td></tr>
-                                        
-                                        <tr><td style="color:#7a8a9a;">近況數據</td>
-                                            <td>主 1 場 (均5.0) / 客 1 場 (均9.0)</td>
-                                        </tr>
-                                    </table>
-                                </div>
-                            </div>
-                        </div>
-                    </td>
-                </tr>
-                
                 <tr class="click-row" data-status="pre" data-ev="pos" data-strong="yes" onclick="toggleDetail('detail-FB0878', this)">
                     <td>FB0878</td>
                     <td style="max-width:130px;overflow:hidden;text-overflow:ellipsis;" title="埃及超級聯賽">埃及超級聯賽</td>
@@ -3278,6 +1845,101 @@
                                         
                                         <tr><td style="color:#7a8a9a;">近況數據</td>
                                             <td>主 0 場 (均0.0) / 客 2 場 (均4.5)</td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                
+                <tr class="click-row" data-status="pre" data-ev="neg" data-strong="no" onclick="toggleDetail('detail-FB0877', this)">
+                    <td>FB0877</td>
+                    <td style="max-width:130px;overflow:hidden;text-overflow:ellipsis;" title="埃及超級聯賽">埃及超級聯賽</td>
+                    <td><strong>基利奧帕達陶瓷</strong></td>
+                    <td><strong>艾阿里</strong></td>
+                    <td>02:00</td>
+                    <td>
+                        <span class="tag">未開賽</span>
+                    </td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td><strong>9.5</strong></td>
+                    <td>2.22</td>
+                    <td>1.58</td>
+                    <td>9.21</td>
+                    <td>
+                        <strong>大</strong>
+                    </td>
+                    <td class="ev-neg" title="期望回報：每投注 $100 的長期預期盈虧">
+                        -2.3%
+                    </td>
+                    <td>
+                        <span class="tag tag-risk-low">低</span>
+                    </td>
+                    <td>57.0</td>
+                    <td style="max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#9ab0c6;" title="艾阿里 一味打邊路傳中，基利奧帕達陶瓷 後防唔忙得閒，安全波照例踢出底線——角球就係咁嚟嘅。 客場嘅 艾阿里 產出反而更惡，基利奧帕達陶瓷 後防今日有排忙。 模型 9.21 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。">💬 艾阿里 一味打邊路傳中，基利奧帕達陶瓷 後防唔忙得閒，安全波照例踢出底線——角球就係咁嚟嘅。 客場嘅 艾阿里 產出反而更惡，基利奧帕達陶瓷 後防今日有排忙。 模型 9.21 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。</td>
+                </tr>
+                <!-- 展開詳情行 -->
+                <tr class="match-detail" id="detail-FB0877">
+                    <td colspan="17">
+                        <div class="detail-inner">
+                            <div style="background:rgba(255,196,0,0.07);border-left:4px solid #ffc400;padding:10px 14px;border-radius:6px;margin-bottom:14px;font-size:13px;line-height:1.8;color:#d8c89a;">
+                                💬 <strong>評語：</strong>艾阿里 一味打邊路傳中，基利奧帕達陶瓷 後防唔忙得閒，安全波照例踢出底線——角球就係咁嚟嘅。 客場嘅 艾阿里 產出反而更惡，基利奧帕達陶瓷 後防今日有排忙。 模型 9.21 粒同馬會 9.5 線大眼望小眼，呢場係睇運氣級別。
+                            </div>
+                            <div class="detail-grid">
+                                <!-- 左欄：初盤/走地 EV 分析 -->
+                                <div class="detail-section">
+                                    <h4>
+                                        初盤 EV 分析
+                                    </h4>
+                                    <table>
+                                        <tr>
+                                            <td style="color:#7a8a9a;">盤口</td>
+                                            <td style="color:#7a8a9a;">賠率</td>
+                                            <td style="color:#7a8a9a;">客觀機率</td>
+                                            <td style="color:#7a8a9a;">EV</td>
+                                            <td style="color:#7a8a9a;">建議</td>
+                                        </tr>
+                                        
+                                        <tr>
+                                            <td>大 9.5</td>
+                                            <td>2.22</td>
+                                            <td>44.02%</td>
+                                            <td class="ev-neg">-2.3%</td>
+                                            <td><span class="tag tag-cold">-EV</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td>細 9.5</td>
+                                            <td>1.58</td>
+                                            <td>55.98%</td>
+                                            <td class="ev-neg">-11.6%</td>
+                                            <td><span class="tag tag-cold">-EV</span></td>
+                                        </tr>
+                                        
+                                    </table>
+
+                                    <h4 style="margin-top:16px;">戰術風格</h4>
+                                    <p style="font-size:12px;line-height:1.8;color:#a0b0c0;">雙方戰術風格接近，邊路與中路攻防交替，角球產出取決於開局後的戰術調整與比賽狀態。</p>
+                                    <div style="margin-top:8px;">
+                                        <span class="tag">主隊: 中路控球型</span>
+                                        <span class="tag">客隊: 邊路突破型</span>
+                                        <span class="tag">戰術倍率: 1.0934</span>
+                                        
+                                    </div>
+                                </div>
+
+                                <!-- 右欄：即時戰術數據 -->
+                                <div class="detail-section">
+                                    
+
+                                    <h4 style="margin-top:16px;">模型參數</h4>
+                                    <table>
+                                        <tr><td style="color:#7a8a9a;">基礎 xC（主+客）</td><td>2.0 + 5.4</td></tr>
+                                        <tr><td style="color:#7a8a9a;">初始 xC</td><td>9.21</td></tr>
+                                        
+                                        <tr><td style="color:#7a8a9a;">近況數據</td>
+                                            <td>主 1 場 (均5.0) / 客 1 場 (均9.0)</td>
                                         </tr>
                                     </table>
                                 </div>
